@@ -7,16 +7,19 @@
 }
 body{
     font-family: 'Comfortaa', cursive;
+    background-color: #FFFFFF;
 }
 html{
     scroll-behavior: smooth;
 }
 p{
-    color: #ADD8E6;
+    color: #333333;
+}
+h1 {
+    color: #2EC4B6;
 }
 
 a,
-  btn {
-    text-decoration: none;
-    color: #ADD8E6;
+.btn {
+    transition: all 300ms ease;
   }

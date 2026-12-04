@@ -3,24 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maxxer - Developer</title>
+    <title>Sufian Ahmad - Developer</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav id="desktop-nav">
-        <div class="logo">Sufian Ahmad</div>
-        <div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+    <div class="window">
+        <div class="header">
+            <div class="dots">
+                <div class="dot red"></div>
+                <div class="dot yellow"></div>
+                <div class="dot green"></div>
+            </div>
+            <div class="window-title">~/portfolio/sufian-ahmad</div>
         </div>
-    </nav>
-    <p class="footer-p">Contact &#169; 2023 Sufian Ahmad. All rights reserved.</p>
-    </footer>
-    <script src="script.js"></script>
+        <div class="content">
+            <div class="sidebar">
+                <h2>// NAVIGATE</h2>
+                <ul id="nav-links">
+                    <li class="active" data-target="about"><span class="file-dot"></span> about.tsx</li>
+                    <li data-target="experience"><span class="file-dot"></span> experience.json</li>
+                    <li data-target="projects"><span class="file-dot"></span> projects.map</li>
+                    <li data-target="contacts"><span class="file-dot"></span> contacts.sh</li>
+                </ul>
+            </div>
+            <div class="main" id="code-display">
+                <div id="about" class="code-block active-block"></div>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
